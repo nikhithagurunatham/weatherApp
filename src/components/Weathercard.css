@@ -1,0 +1,27 @@
+.weather-card {
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 12px;
+  background: #f9fafc;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  width: 280px;
+  text-align: center;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.chart-container {
+  margin-top: 10px;
+}

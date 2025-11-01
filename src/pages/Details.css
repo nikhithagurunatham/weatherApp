@@ -1,0 +1,48 @@
+.details-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #222;
+  font-family: sans-serif;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+h2, h3 {
+  margin-bottom: 10px;
+}
+
+.current-section,
+.hourly-section,
+.daily-section {
+  margin: 20px 0;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f2f2f2;
+}
+
+.hourly-grid,
+.daily-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+}
+
+.hour-card,
+.day-card {
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.hour-card img,
+.day-card img {
+  width: 50px;
+  height: 50px;
+}
